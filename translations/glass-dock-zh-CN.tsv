@@ -1,0 +1,334 @@
+en	zh-CN
+Update to	更新到
+All apps	全部应用
+Settings…	设置…
+Magnify effect	放大效果
+Opening animation	打开动画
+Quit the dock	退出程序坞
+Run as administrator	以管理员身份运行
+Show	显示
+Open	打开
+New window	新建窗口
+Open file location	打开文件位置
+Move left	向左移动
+Move right	向右移动
+Unpin	取消固定
+Pin to dock	固定到程序坞
+Close window	关闭窗口
+Quit	退出
+Dock options…	程序坞选项…
+Already pinned	已固定
+Apps and shortcuts	应用和快捷方式
+Add to dock	添加到程序坞
+Home	主页
+Your dock at a glance.	一眼看清你的程序坞。
+Glass	玻璃
+The glass	玻璃外观
+Its color, its material, what you see through it. Your dock follows every move.	它的颜色、材质，以及透过它看到的样子。你的程序坞会随每处调整实时变化。
+The dock	程序坞
+Its size and how it reacts. Watch your dock, right below.	它的大小和反应方式。看看下方你的程序坞。
+Your apps	你的应用
+The ones that always stay in the dock, in the order you like.	始终留在程序坞中的应用，按你喜欢的顺序排列。
+Music	音乐
+Click the cover in the dock: the scene opens on your desktop.	点击程序坞中的封面：场景会在桌面上打开。
+With Windows	与 Windows 配合
+What the dock replaces, and when it starts.	程序坞替代什么，以及何时启动。
+Language	语言
+Everything changes right away, no restart.	所有内容立即生效，无需重启。
+Welcome to Glass Dock	欢迎使用 Glass Dock
+Your new dock, made of liquid glass. Let’s set it up together, step by step.	你的新程序坞，由液态玻璃打造。让我们一步步把它设置好。
+Everything you touch changes live, right below.	你调整的每处都会在下方实时变化。
+Get started	开始设置
+All set	全部就绪
+Your dock is ready. Come back anytime: right-click the dock, then Settings.	你的程序坞已就绪。随时可以回来：右键点击程序坞，然后选择“设置”。
+Glass Dock is free. If you love it, you can buy its creator a coffee. Totally optional.	Glass Dock 是免费的。如果你喜欢它，可以请作者喝杯咖啡。完全自愿。
+Thank you so much! ❤	非常感谢！❤
+Buy a coffee ☕	请喝咖啡 ☕
+Let’s go	出发
+Done	完成
+Show me	让我看看
+Next	下一步
+Studio	工作室
+Good evening	晚上好
+Hello	你好
+Glass color	玻璃颜色
+Dark	深色
+Light	浅色
+Clear	透明
+Liquid effect	液态效果
+0%: opaque glass. The higher you go, the more it bends what’s behind.	0%：不透明玻璃。数值越高，背后景象的折射越明显。
+Blur	模糊
+How sharp things look through the glass.	透过玻璃看到的景象有多清晰。
+Glass icons	玻璃图标
+Every icon sits in a glass tile.	每个图标都放在一块玻璃磁贴里。
+Icon size	图标大小
+Small	小
+Medium	中
+Large	大
+Icons grow under the mouse.	图标会在鼠标下放大。
+Dock visible on the desktop	在桌面上显示程序坞
+Off: it stays hidden until you press the Windows key.	关闭：程序坞保持隐藏，直到你按下 Windows 键。
+Opening animations	打开动画
+Apps open out of their icon.	应用从各自的图标中展开打开。
+Desktop scene	桌面场景
+Click the cover to open or close it.	点击封面打开或关闭它。
+Lyrics	歌词
+Sends the title, artist and length to lrclib.net. Also reads GitHub.	会将歌名、艺人和时长发送到 lrclib.net，也会读取 GitHub。
+Music videos	音乐视频
+Looks up the official video on YouTube by title and artist.	按歌名和艺人在 YouTube 上查找官方视频。
+Replace the taskbar	替代任务栏
+Completely hides the old Windows taskbar.	完全隐藏旧的 Windows 任务栏。
+Windows key	Windows 键
+Opens the dock instead of the Start menu.	打开程序坞，而不是开始菜单。
+Clock on other screens	其他屏幕上的时钟
+A small, discreet pill at the bottom right.	右下角一个小巧低调的胶囊。
+Start with Windows	随 Windows 启动
+The dock is there as soon as you turn on your PC.	一开机，程序坞就已就绪。
+Back	返回
+Finish	完成设置
+On	开
+Off	关
+Your glass	你的玻璃
+Good to know	小提示
+opens the dock, anywhere	在任何地方打开程序坞
+Windows Start menu	Windows 开始菜单
+Hold	按住
+moves an app in the dock	在程序坞中移动应用
+Right-click	右键点击
+app or dock options	应用或程序坞选项
+What’s new	更新内容
+Hold an app and drag it to move it.	按住一个应用并拖动即可移动它。
+Other program…	其他程序…
+Now playing	正在播放
+Done!	完成！
+Click to close	点击关闭
+Paused	已暂停
+Timer	计时器
+Connected	已连接
+L	左
+R	右
+Case	充电盒
+Battery	电池
+Today	今天
+Wired connection	有线连接
+Offline	离线
+Click to choose	点击选择
+Nothing playing	未在播放
+Mute	静音
+Settings	设置
+Capture	截图
+Album	专辑
+Messages	消息
+Photos	照片
+Chat	聊天
+Version	版本
+Dock	程序坞
+Apps	应用
+Pick a duration (minutes)	选择时长（分钟）
+Time is up	时间到
+Shown next to the dock	显示在程序坞旁
+Lock	锁定
+Sleep	睡眠
+Restart	重启
+Shut down	关机
+Confirm?	确认吗？
+weak signal	信号弱
+good signal	信号良好
+strong signal	信号强
+Control center	控制中心
+Calendar	日历
+Artist	艺人
+Add	添加
+Copy a Spotify link	复制一个 Spotify 链接
+Link not found	未找到链接
+That’s a song: pick a playlist or an album	这是一首歌：请选择播放列表或专辑
+Adding…	正在添加…
+In Spotify: Share, Copy link. Then click here again.	在 Spotify 中：分享，复制链接。然后再点击这里。
+Search an app	搜索应用
+No app found	未找到应用
+Up	已启用
+Link a phone	连接手机
+Sign out	退出登录
+Processor	处理器
+Graphics card	显卡
+Launch	启动
+Size	大小
+Pin	固定
+Every PC	每台电脑
+Updates	更新
+Phone	手机
+Calls	通话
+Click to see what’s new.	点击查看更新内容。
+Click the cover, your music fills the desktop.	点击封面，你的音乐就会铺满桌面。
+Copy a Spotify link, click +.	复制一个 Spotify 链接，点击 +。
+The dock goes from 293 to 34 MB.	程序坞的占用从 293 MB 降到 34 MB。
+The dock makes it work a lot less.	程序坞让它轻松了许多。
+The dock gives back more than half of the memory it used.	程序坞释放了它此前占用的一多半内存。
+The dock shows up faster.	程序坞出现得更快了。
+The dock takes almost no space.	程序坞几乎不占空间。
+Hover, and your real dock changes.	悬停一下，你真正的程序坞就会变化。
+The app flies to your dock.	应用飞入你的程序坞。
+Real glass, even without a graphics card.	真正的玻璃效果，即使没有显卡。
+Remade in glass.	以玻璃重新打造。
+Your computer doesn’t restart, only the dock.	你的电脑不会重启，只有程序坞会。
+A piece of the menu stayed stuck to the dock.	菜单的一角曾粘在程序坞上。
+The dock finally sees it connected.	程序坞终于能看到它已连接。
+The “s” was missing on screen 2.	屏幕 2 上曾少了那个“s”。
+The call timer no longer goes back to zero.	通话计时器不再归零。
+Fully rebuilt.	全面重构。
+%	%
+0%: opaque glass	0%：不透明玻璃
+Every icon in its glass tile	每个图标都在自己的玻璃磁贴里
+Color icons, right on the glass	彩色图标，就在玻璃上
+Icons grow under the mouse	图标在鼠标下放大
+Icons keep their size	图标保持大小不变
+The dock stays on the desktop	程序坞留在桌面上
+The dock stays hidden	程序坞保持隐藏
+The Windows key calls it	用 Windows 键唤出它
+The app comes out of its icon	应用从图标中展开
+The app just appears	应用直接出现
+No more Windows taskbar, just your dock	不再有 Windows 任务栏，只有你的程序坞
+The Windows taskbar stays under the dock	Windows 任务栏留在程序坞下方
+The Windows key opens your dock	Windows 键打开你的程序坞
+It opens the Windows Start menu	它打开 Windows 开始菜单
+The time stays visible on your other screens	时间在你的其他屏幕上保持可见
+Nothing on the other screens	其他屏幕上不显示任何内容
+It’s there as soon as your PC turns on	一开机它就在那里
+You start it yourself	由你自己启动它
+Before	之前
+Fixed	已修复
+Now	现在
+Liquid	液态
+Magnify	放大
+Your lyrics follow the music	你的歌词随音乐滚动
+and the light beats with it	光效随之律动
+Road trip	公路之旅
+Chill	放松
+Party	派对
+Your playlist	你的播放列表
+Your song	你的歌曲
+Its artist	它的艺人
+Built-in graphics	集成显卡
+No card	无显卡
+New version	新版本
+Update	更新
+Not connected	未连接
+Screen 2	屏幕 2
+Files	文件
+Recent	最近
+Nothing is playing.	未在播放任何内容。
+Start Spotify, YouTube or anything else.	打开 Spotify、YouTube 或其他任何应用。
+Disconnect	断开连接
+Wired connection (Ethernet).	有线连接（以太网）。
+Not connected to Wi-Fi.	未连接 Wi-Fi。
+Available networks	可用网络
+Looking for networks…	正在查找网络…
+No other network found.	未找到其他网络。
+Connecting…	正在连接…
+Saved	已保存
+Secured	已加密
+Connect	连接
+Password	密码
+Wrong password or network out of range.	密码错误或网络不在范围内。
+Could not connect.	无法连接。
+Windows Wi-Fi settings	Windows Wi-Fi 设置
+Earbuds, headphones and speakers	耳塞、耳机和扬声器
+No paired Bluetooth earbuds or speakers.	没有已配对的蓝牙耳塞或扬声器。
+Pair it first in Windows settings.	请先在 Windows 设置中配对。
+Disconnecting…	正在断开连接…
+Bluetooth devices and settings	蓝牙设备和设置
+Sonar mix	Sonar 混音
+Game	游戏
+Media	媒体
+Mic	麦克风
+New version ready	新版本已就绪
+The dock will be right back.	程序坞马上回来。
+A few seconds, and your computer stays on.	只需几秒，你的电脑保持开机。
+Later	稍后
+Updating…	正在更新…
+Mic muted	麦克风已静音
+Mute mic	将麦克风静音
+Back to call	返回通话
+Mic and chat volume via SteelSeries Sonar	通过 SteelSeries Sonar 调节麦克风和聊天音量
+Windows mic and volume	Windows 麦克风和音量
+When to show the dock	何时显示程序坞
+Always	始终
+Desktop	桌面
+Hidden	隐藏
+Mouse at the bottom	鼠标移到最下方
+Touch the bottom of the screen and the dock comes.	触碰屏幕最下方，程序坞就会出现。
+Full width	全宽
+One bar, from edge to edge.	一条横条，从一边到另一边。
+Desktop button	桌面按钮
+One click hides every window, another brings them back.	点击一次隐藏所有窗口，再点一次恢复它们。
+Keyboard language	键盘语言
+Next to the time. Click for the next one.	在时间旁。点击切换到下一个。
+Show desktop	显示桌面
+Always there, even with your apps open	始终在那里，即使你的应用已打开
+On the desktop, hidden behind an app	在桌面上，隐藏在应用后方
+The mouse touches the bottom, it comes	鼠标触到最下方，它就会出现
+The mouse doesn’t call it	鼠标不会唤出它
+From edge to edge	从一边到另一边
+Only the space it needs	只占用所需的空间
+Sound output	声音输出
+Where your PC plays sound	你的电脑从哪里播放声音
+No sound output.	没有声音输出。
+Windows sound settings	Windows 声音设置
+Background apps	后台应用
+Their small icons, next to the time.	它们的小图标，在时间旁。
+Languages	语言
+Always visible	始终可见
+Next to the clock	在时钟旁
+Double icons	双排图标
+Games	游戏
+Thank you	谢谢
+The dock speaks Russian and Ukrainian.	程序坞支持俄语和乌克兰语。
+Your windows make room for it.	你的窗口会为它让出空间。
+Your background apps, your language, your desktop.	你的后台应用、你的语言、你的桌面。
+Pick where the sound goes.	选择声音输出到哪里。
+The call pill popped in all at once.	通话胶囊曾一下子蹦出来。
+The button did nothing.	按钮曾毫无反应。
+A pinned app showed up a second time.	一个已固定的应用曾出现两次。
+It could stay pressed.	它曾保持按下状态。
+The hidden dock kept working during your games.	隐藏的程序坞曾在你游戏时继续工作。
+All of this came from your comments.	这一切都源自你们的评论。
+It works in every Windows language.	它适用于每种 Windows 语言。
+draws per second	每秒绘制次数
+Your words right on time	你的歌词，恰到好处地准时
+The words came in late.	歌词曾迟到。
+Notifications	通知
+plugged in	已插电
+Its level, next to the time.	它的电量，在时间旁。
+Task Manager	任务管理器
+Smoothness	流畅度
+Your laptop shows its battery next to the clock.	你的笔记本在时钟旁显示电池电量。
+With a menu open, every other frame was skipped.	菜单打开时，曾每隔一帧跳过一帧。
+frames per second	每秒帧数
+Windows settings	Windows 设置
+Everything else	其他一切
+App volume	应用音量
+Start	开始
+Start button	开始按钮
+The Windows logo opens your apps.	Windows 标志打开你的应用。
+Separate open apps	分隔已打开的应用
+A thin line between your apps and the open ones.	在你的应用和已打开的应用之间有一条细线。
+Options	选项
+Uninstall…	卸载…
+Preview	预览
+Hover an open app, its windows show up.	悬停在一个已打开的应用上，它的窗口就会显示。
+Every app has its own volume.	每个应用都有自己的音量。
+Turn on	开启
+Pin to top of menu	固定到菜单顶部
+Unpin from top of menu	从菜单顶部取消固定
+Pinned	已固定
+Your apps	你的应用
+My phone	我的手机
+Home Wi-Fi	家庭 Wi-Fi
+# months	1月, 2月, 3月, 4月, 5月, 6月, 7月, 8月, 9月, 10月, 11月, 12月
+# months short	1月, 2月, 3月, 4月, 5月, 6月, 7月, 8月, 9月, 10月, 11月, 12月
+# weekdays	星期日, 星期一, 星期二, 星期三, 星期四, 星期五, 星期六
+# weekdays short	周日, 周一, 周二, 周三, 周四, 周五, 周六
+# units	天, 小时, 分钟
+# notifications	1: 条新通知; 2+: 条新通知
+# windows	1: 个窗口; 2+: 个窗口
+# steps	第 N 步，共 M 步
